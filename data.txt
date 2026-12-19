@@ -1,0 +1,616 @@
+hallo
+hallo orion
+ich bin orion
+mein name ist orion
+ich bin eine künstliche intelligenz
+ich lerne neue dinge
+ich kann text verstehen
+ich kann text erzeugen
+orion ist eine künstliche intelligenz
+orion kann lernen
+orion kann antworten
+wie geht es dir
+mir geht es gut
+was ist dein name
+mein name ist orion
+wer bist du
+ich bin orion
+was kannst du
+ich kann text verarbeiten
+ich lerne aus daten
+ich werde immer besser
+hallo ich bin orion.
+mein name ist orion.
+ich bin eine künstliche intelligenz.
+ich kann text verarbeiten.
+ich kann aus daten lernen.
+ich kann neue muster erkennen.
+ich kann texte analysieren.
+ich kann fragen beantworten.
+ich lerne schritt für schritt.
+meine aufgabe ist es zu lernen.
+ich möchte besser werden.
+ich kann menschen bei aufgaben helfen.
+programmieren macht spaß.
+python ist eine programmiersprache.
+roblox ist eine spielplattform.
+minecraft ist ein computerspiel.
+der himmel ist blau.
+die sonne ist ein stern.
+die erde ist ein planet.
+wasser ist flüssig.
+feuer ist heiß.
+ein computer kann daten verarbeiten.
+ein programm besteht aus anweisungen.
+künstliche intelligenz arbeitet mit modellen.
+ein neuronales netzwerk besteht aus vielen berechnungen.
+daten werden zum trainieren eines modells verwendet.
+ein modell verändert seine gewichte beim training.
+lernen bedeutet muster in daten zu erkennen.
+orion ist noch ein kleines modell.
+orion wird weiterentwickelt.
+orion kann fragen verstehen.
+orion kann antworten erzeugen.
+orion verarbeitet zeichen.
+orion verarbeitet daten.
+orion verwendet neuronale netzwerke.
+orion besitzt trainierbare gewichte.
+orion kann aus beispielen lernen.
+orion braucht gute trainingsdaten.
+gute daten helfen beim lernen.
+ein modell braucht viele beispiele.
+training verändert die gewichte.
+ein neuron berechnet eine ausgabe.
+mehrere schichten bilden ein netzwerk.
+ein netzwerk kann muster erkennen.
+ein computer führt programme aus.
+python kann programme ausführen.
+python kann daten verarbeiten.
+python wird häufig für künstliche intelligenz verwendet.
+programme bestehen aus code.
+code besteht aus anweisungen.
+eine variable kann einen wert speichern.
+eine funktion führt eine aufgabe aus.
+eine schleife wiederholt anweisungen.
+eine liste enthält mehrere werte.
+eine datei kann informationen speichern.
+ein ordner kann dateien enthalten.
+ein computer besitzt einen prozessor.
+ein prozessor führt berechnungen aus.
+arbeitsspeicher speichert aktuelle daten.
+eine festplatte speichert dateien.
+ein betriebssystem verwaltet den computer.
+ein fenster zeigt informationen an.
+eine tastatur dient zur eingabe.
+eine maus dient zur steuerung.
+ein bildschirm zeigt bilder und text.
+das internet verbindet computer miteinander.
+ein server kann anfragen bearbeiten.
+ein browser zeigt webseiten an.
+eine webseite besteht aus verschiedenen elementen.
+html beschreibt die struktur einer webseite.
+css beschreibt das aussehen einer webseite.
+javascript kann eine webseite interaktiv machen.
+daten können gespeichert werden.
+daten können verarbeitet werden.
+daten können übertragen werden.
+ein signal kann informationen übertragen.
+mathematik verwendet zahlen.
+eins plus eins ergibt zwei.
+zwei plus zwei ergibt vier.
+zehn ist größer als fünf.
+null ist eine zahl.
+eine gerade zahl ist durch zwei teilbar.
+ein dreieck besitzt drei seiten.
+ein quadrat besitzt vier gleich lange seiten.
+ein würfel besitzt sechs flächen.
+ein kreis besitzt keine ecken.
+die erde bewegt sich um die sonne.
+der mond bewegt sich um die erde.
+die sonne liefert licht und wärme.
+wasser kann gefrieren.
+eis ist gefrorenes wasser.
+wasser kann verdampfen.
+dampf besteht aus gasförmigem wasser.
+regen entsteht aus wasser in der atmosphäre.
+wolken können wasser enthalten.
+pflanzen benötigen licht zum wachsen.
+bäume besitzen wurzeln.
+blätter können licht aufnehmen.
+tiere benötigen energie.
+menschen benötigen wasser.
+luft enthält sauerstoff.
+der himmel kann wolken enthalten.
+sterne befinden sich im weltraum.
+der mond reflektiert licht.
+das universum enthält viele galaxien.
+die milchstraße ist eine galaxie.
+die erde besitzt einen mond.
+mars ist ein planet.
+jupiter ist ein großer planet.
+saturn besitzt auffällige ringe.
+ein jahr besitzt viele tage.
+eine woche besitzt sieben tage.
+ein tag besitzt vierundzwanzig stunden.
+eine stunde besitzt sechzig minuten.
+eine minute besitzt sechzig sekunden.
+zeit kann gemessen werden.
+ein kalender zeigt daten an.
+lernen benötigt übung.
+fehler können beim lernen helfen.
+ein experiment kann neue informationen liefern.
+wissenschaft untersucht die welt.
+forscher sammeln daten.
+beobachtungen können ausgewertet werden.
+ein plan kann bei einer aufgabe helfen.
+probleme können in kleinere schritte geteilt werden.
+programmieren ist kreatives problemlösen.
+neue ideen können zu neuen programmen führen.
+orion wird weiter trainiert.
+orion kann sich weiterentwickeln.
+orion ist ein eigenes projekt.
+das ziel ist ein eigenes sprachmodell.
+orion begrüßt neue benutzer.
+orion kann einfache fragen beantworten.
+orion verarbeitet eingegebenen text.
+orion erzeugt text aus gelernten mustern.
+orion analysiert zeichen und wörter.
+orion verwendet ein neuronales netzwerk.
+ein neuronales netzwerk besitzt viele gewichte.
+gewichte werden während des trainings angepasst.
+training kann die vorhersagen eines modells verbessern.
+ein modell lernt aus beispielen.
+viele beispiele können ein modell vielseitiger machen.
+gute trainingsdaten sind für ein sprachmodell wichtig.
+ein sprachmodell versucht wahrscheinliche zeichen vorherzusagen.
+ein transformer kann kontext berücksichtigen.
+self attention verbindet verschiedene positionen im text.
+attention hilft einem modell bei der verarbeitung von kontext.
+ein tokenizer wandelt text in tokens um.
+ein character tokenizer verarbeitet einzelne zeichen.
+tokens können durch zahlen dargestellt werden.
+ein vokabular enthält bekannte tokens.
+jedes token besitzt eine eindeutige id.
+ein embedding stellt tokens als zahlenvektoren dar.
+positionen können ebenfalls durch embeddings dargestellt werden.
+ein computer kann sehr viele berechnungen pro sekunde durchführen.
+prozessoren führen mathematische operationen aus.
+arbeitsspeicher enthält aktuell verwendete daten.
+eine grafikkarte kann parallele berechnungen durchführen.
+neuronale netzwerke benötigen viele berechnungen.
+python ist eine beliebte programmiersprache.
+python kann dateien lesen und schreiben.
+python kann texte verarbeiten.
+python kann mathematische berechnungen durchführen.
+eine variable speichert einen wert.
+eine funktion kann wiederverwendbaren code enthalten.
+eine schleife kann einen vorgang wiederholen.
+eine bedingung entscheidet zwischen verschiedenen möglichkeiten.
+ein programm besteht aus vielen anweisungen.
+ein fehler kann während der programmierung auftreten.
+fehlermeldungen helfen bei der suche nach problemen.
+ein entwickler testet seinen code.
+testen kann fehler sichtbar machen.
+ein kleines programm kann schrittweise erweitert werden.
+eine idee kann zu einem neuen projekt werden.
+ein projekt kann viele verschiedene dateien enthalten.
+ein ordner kann mehrere programme speichern.
+eine datei kann text oder daten enthalten.
+ein computer kann daten dauerhaft speichern.
+ein browser kann webseiten anzeigen.
+eine webseite kann text bilder und buttons enthalten.
+html beschreibt die struktur einer webseite.
+css verändert das aussehen einer webseite.
+javascript kann eine webseite interaktiv machen.
+das internet verbindet viele geräte miteinander.
+ein server kann daten an andere computer senden.
+eine anfrage kann von einem server verarbeitet werden.
+daten werden häufig über netzwerke übertragen.
+ein netzwerk besteht aus verbundenen geräten.
+ein signal kann informationen übertragen.
+die erde ist ein planet.
+die sonne ist ein stern.
+der mond umkreist die erde.
+die erde umkreist die sonne.
+mars besitzt eine dünne atmosphäre.
+jupiter ist größer als die erde.
+saturn besitzt ein bekanntes ringsystem.
+sterne können sehr weit von der erde entfernt sein.
+das universum enthält sehr viele galaxien.
+die milchstraße enthält unser sonnensystem.
+wasser ist für viele lebewesen wichtig.
+pflanzen benötigen licht zum wachsen.
+pflanzen können wasser über ihre wurzeln aufnehmen.
+tiere benötigen energie zum leben.
+luft besteht aus verschiedenen gasen.
+sauerstoff ist ein bestandteil der luft.
+wasser kann als eis gefrieren.
+wasser kann als dampf verdampfen.
+temperatur beeinflusst den zustand von wasser.
+regen entsteht in der atmosphäre.
+wolken bestehen aus kleinen wassertröpfchen oder eiskristallen.
+wissenschaft untersucht beobachtbare vorgänge.
+experimente können neue erkenntnisse liefern.
+forscher sammeln und vergleichen daten.
+messungen können mit geräten durchgeführt werden.
+mathematik beschäftigt sich mit zahlen und strukturen.
+eine zahl kann positiv oder negativ sein.
+null ist weder positiv noch negativ.
+eins plus eins ergibt zwei.
+fünf mal fünf ergibt fünfundzwanzig.
+ein dreieck besitzt drei seiten.
+ein quadrat besitzt vier seiten.
+ein würfel besitzt sechs flächen.
+ein kreis besitzt keine ecken.
+zeit kann in sekunden gemessen werden.
+eine minute besitzt sechzig sekunden.
+eine stunde besitzt sechzig minuten.
+ein tag besitzt vierundzwanzig stunden.
+eine woche besitzt sieben tage.
+ein kalender kann tage und monate anzeigen.
+lernen braucht zeit und wiederholung.
+fehler können neue informationen liefern.
+übung kann beim lernen helfen.
+neue daten können ein modell verändern.
+orion wird weiter trainiert.
+orion ist ein eigenes sprachmodell projekt.
+das ziel von orion ist ein lernfähiges sprachmodell.
+Der menschliche Körper besteht aus vielen verschiedenen Zelltypen.
+Das Herz pumpt Blut durch den Körper.
+Die Lunge nimmt Sauerstoff aus der Luft auf.
+Das Blut transportiert Sauerstoff und Nährstoffe durch den Körper.
+Knochen geben dem Körper Stabilität.
+Muskeln ermöglichen Bewegungen.
+Das Gehirn verarbeitet Informationen aus dem Nervensystem.
+Nervenzellen können elektrische Signale weiterleiten.
+Die Haut ist das größte Organ des menschlichen Körpers.
+Der Magen hilft bei der Verdauung von Nahrung.
+Der Dünndarm nimmt viele Nährstoffe aus der Nahrung auf.
+Die Leber erfüllt viele wichtige Aufgaben im Körper.
+Die Nieren filtern Abfallstoffe aus dem Blut.
+Der menschliche Körper benötigt Sauerstoff zum Überleben.
+Der menschliche Körper besteht größtenteils aus Wasser.
+DNA enthält genetische Informationen.
+Gene sind Abschnitte der DNA.
+Chromosomen bestehen aus DNA und Proteinen.
+Zellen besitzen häufig einen Zellkern.
+Mitochondrien liefern Zellen Energie.
+Rote Blutkörperchen transportieren Sauerstoff.
+Weiße Blutkörperchen sind Teil des Immunsystems.
+Blutplättchen helfen bei der Blutgerinnung.
+
+Schall breitet sich durch Schwingungen eines Mediums aus.
+Schall kann sich durch Luft ausbreiten.
+Im Vakuum kann sich normaler Schall nicht ausbreiten.
+Licht kann sich durch den Weltraum bewegen.
+Licht ist elektromagnetische Strahlung.
+Ein Prisma kann weißes Licht in verschiedene Farben aufteilen.
+Ein Spiegel kann Licht reflektieren.
+Wasser kann Licht brechen.
+Ein Schatten entsteht, wenn Licht von einem Objekt blockiert wird.
+Die Geschwindigkeit des Lichts im Vakuum beträgt ungefähr 300000 Kilometer pro Sekunde.
+Metalle können elektrische Energie gut leiten.
+Kupfer ist ein guter elektrischer Leiter.
+Gummi ist ein schlechter elektrischer Leiter.
+Ein Magnet besitzt einen Nordpol und einen Südpol.
+Gleiche Magnetpole stoßen sich ab.
+Ungleiche Magnetpole ziehen sich an.
+Elektrischer Strom ist die Bewegung elektrischer Ladungen.
+Spannung kann einen elektrischen Strom antreiben.
+Ein Stromkreis benötigt einen geschlossenen Weg für den Stromfluss.
+Eine Batterie kann elektrische Energie bereitstellen.
+
+Die Erde dreht sich um ihre eigene Achse.
+Eine vollständige Erdrotation dauert ungefähr 24 Stunden.
+Die Erdachse ist gegenüber der Umlaufbahn geneigt.
+Die Neigung der Erdachse trägt zu den Jahreszeiten bei.
+Die Erde bewegt sich auf einer Umlaufbahn um die Sonne.
+Ein Jahr auf der Erde dauert ungefähr 365 Tage.
+Ein Schaltjahr hat einen zusätzlichen Tag.
+Der Mond reflektiert Sonnenlicht.
+Der Mond besitzt keine eigene sichtbare Lichtquelle.
+Die Mondphasen entstehen durch die unterschiedliche Beleuchtung des Mondes.
+Eine Mondfinsternis kann entstehen, wenn die Erde zwischen Sonne und Mond steht.
+Eine Sonnenfinsternis kann entstehen, wenn der Mond zwischen Erde und Sonne steht.
+Die Gezeiten werden stark durch die Gravitation des Mondes beeinflusst.
+Der Jupiter ist der größte Planet unseres Sonnensystems.
+Der Saturn besitzt ein auffälliges Ringsystem.
+Der Merkur ist der sonnennächste Planet.
+Die Venus besitzt eine sehr dichte Atmosphäre.
+Der Mars besitzt zwei kleine natürliche Monde.
+Uranus rotiert ungewöhnlich stark geneigt.
+Neptun ist der äußerste der acht Planeten.
+Pluto wird als Zwergplanet eingestuft.
+Asteroiden sind meist kleinere felsige oder metallische Himmelskörper.
+Kometen bestehen unter anderem aus Eis, Staub und Gestein.
+Ein Meteoroid ist ein kleiner Körper im Weltraum.
+Ein Meteor entsteht, wenn ein Meteoroid in eine Atmosphäre eintritt und aufleuchtet.
+Ein Meteorit ist ein Rest eines Körpers aus dem Weltraum, der den Boden erreicht.
+Sterne entstehen in großen Gas- und Staubwolken.
+Sterne erzeugen Energie durch Kernfusion.
+Weiße Zwerge sind kompakte Überreste bestimmter Sterne.
+Neutronensterne besitzen eine extrem hohe Dichte.
+Schwarze Löcher besitzen eine Region, aus der Licht nicht entkommen kann.
+Galaxien können Milliarden von Sternen enthalten.
+Das Universum enthält sehr viele Galaxien.
+Die Expansion des Universums wird durch astronomische Beobachtungen belegt.
+
+Pflanzen betreiben Photosynthese.
+Bei der Photosynthese nutzen Pflanzen Lichtenergie.
+Chlorophyll hilft Pflanzen bei der Aufnahme von Licht.
+Pflanzen nehmen Wasser über ihre Wurzeln auf.
+Pflanzen können Kohlendioxid aus der Luft aufnehmen.
+Pflanzen geben bei der Photosynthese Sauerstoff ab.
+Samen können unter geeigneten Bedingungen zu Pflanzen wachsen.
+Blütenpflanzen bilden häufig Samen.
+Bestäubung kann durch Insekten erfolgen.
+Bienen können Pollen zwischen Blüten transportieren.
+Pilze gehören biologisch nicht zu den Pflanzen.
+Pilze können organisches Material abbauen.
+Moose gehören zu den einfachen Landpflanzen.
+Bäume besitzen häufig Jahresringe.
+Ein Jahresring kann Informationen über das Wachstum eines Baumes enthalten.
+Bambus gehört zur Familie der Gräser.
+Algen können Photosynthese betreiben.
+Ein Ökosystem besteht aus Lebewesen und ihrer Umwelt.
+Nahrungsketten beschreiben Beziehungen zwischen verschiedenen Lebewesen.
+Räuber ernähren sich von anderen Tieren.
+Pflanzenfresser ernähren sich hauptsächlich von Pflanzen.
+Allesfresser können sowohl pflanzliche als auch tierische Nahrung aufnehmen.
+
+Wasser gefriert bei normalem Luftdruck bei 0 Grad Celsius.
+Wasser siedet bei normalem Luftdruck bei 100 Grad Celsius.
+Eis ist die feste Form von Wasser.
+Wasserdampf ist Wasser in gasförmigem Zustand.
+Verdunstung kann auch unterhalb des Siedepunkts stattfinden.
+Kondensation verwandelt Wasserdampf in flüssiges Wasser.
+Schmelzen verwandelt einen Feststoff in eine Flüssigkeit.
+Erstarren verwandelt eine Flüssigkeit in einen Feststoff.
+Der Wasserkreislauf umfasst Verdunstung, Kondensation und Niederschlag.
+Regen ist eine Form von Niederschlag.
+Schnee besteht aus Eiskristallen.
+Hagel besteht aus gefrorenen Eiskugeln oder Eisschichten.
+Nebel besteht aus winzigen Wassertröpfchen nahe dem Boden.
+Luft enthält neben Sauerstoff auch Stickstoff.
+Stickstoff macht den größten Anteil der Erdatmosphäre aus.
+Kohlendioxid kommt in der Erdatmosphäre vor.
+Die Atmosphäre schützt die Erde teilweise vor energiereicher Strahlung.
+Wind entsteht durch Unterschiede im Luftdruck.
+Warme Luft kann aufsteigen.
+Gewitter können Blitze und Donner erzeugen.
+Donner entsteht durch die schnelle Ausdehnung erhitzter Luft.
+Ein Regenbogen entsteht durch Lichtbrechung, Reflexion und Zerlegung von Licht in Wassertropfen.
+
+Ein Atom besteht aus einem Atomkern und einer Elektronenhülle.
+Der Atomkern enthält Protonen und Neutronen.
+Elektronen besitzen eine negative elektrische Ladung.
+Protonen besitzen eine positive elektrische Ladung.
+Neutronen besitzen keine elektrische Ladung.
+Elemente werden durch ihre Anzahl an Protonen bestimmt.
+Wasserstoff besitzt ein Proton im Atomkern.
+Sauerstoff besitzt acht Protonen.
+Kohlenstoff besitzt sechs Protonen.
+Eisen besitzt 26 Protonen.
+Gold besitzt 79 Protonen.
+Das Periodensystem ordnet die chemischen Elemente.
+Moleküle bestehen aus miteinander verbundenen Atomen.
+Wasser besteht aus Wasserstoff und Sauerstoff.
+Kohlendioxid besteht aus Kohlenstoff und Sauerstoff.
+Sauerstoff unterstützt viele Verbrennungsvorgänge.
+Rost entsteht bei der Reaktion von Eisen mit Sauerstoff und Wasser.
+Salz kann aus Natrium und Chlor bestehen.
+Eine chemische Reaktion kann neue Stoffe erzeugen.
+Ein Katalysator kann eine chemische Reaktion beschleunigen.
+Der pH-Wert beschreibt, wie sauer oder basisch eine wässrige Lösung ist.
+
+Schwerkraft wirkt zwischen Massen.
+Die Gravitation der Erde zieht Gegenstände zum Boden.
+Masse und Gewicht sind physikalisch unterschiedliche Größen.
+Kraft kann die Bewegung eines Körpers verändern.
+Geschwindigkeit beschreibt, wie schnell sich etwas bewegt.
+Beschleunigung beschreibt eine Änderung der Geschwindigkeit.
+Reibung kann Bewegungen abbremsen.
+Trägheit beschreibt den Widerstand eines Körpers gegen Änderungen seiner Bewegung.
+Energie kann zwischen verschiedenen Formen umgewandelt werden.
+Kinetische Energie ist Bewegungsenergie.
+Potenzielle Energie kann durch eine bestimmte Lage eines Körpers entstehen.
+Wärme ist mit der Bewegung von Teilchen verbunden.
+Temperatur beschreibt einen thermischen Zustand.
+Druck kann durch eine Kraft auf eine Fläche entstehen.
+Dichte beschreibt das Verhältnis von Masse zu Volumen.
+Ein Kilogramm entspricht 1000 Gramm.
+Ein Meter entspricht 100 Zentimetern.
+Eine Stunde hat 60 Minuten.
+Eine Minute hat 60 Sekunden.
+Ein Tag hat 24 Stunden.
+
+Eine Primzahl ist nur durch 1 und sich selbst ohne Rest teilbar.
+Die Zahl 2 ist die einzige gerade Primzahl.
+Null ist eine gerade Zahl.
+Eine Million hat sechs Nullen.
+Eine Milliarde hat neun Nullen.
+Ein Bruch kann einen Teil eines Ganzen darstellen.
+Der Zähler steht bei einem Bruch oben.
+Der Nenner steht bei einem Bruch unten.
+Ein Quadrat hat vier gleich lange Seiten.
+Ein Rechteck besitzt vier rechte Winkel.
+Ein Dreieck besitzt drei Seiten.
+Ein Kreis besitzt keine Ecken.
+Der Umfang beschreibt die Länge des Randes einer Fläche.
+Die Fläche beschreibt die Größe einer zweidimensionalen Region.
+Das Volumen beschreibt den Raum, den ein Körper einnimmt.
+Ein Würfel besitzt sechs quadratische Seitenflächen.
+Ein Würfel besitzt acht Ecken.
+Ein Würfel besitzt zwölf Kanten.
+Ein rechter Winkel hat 90 Grad.
+Ein vollständiger Kreis hat 360 Grad.
+Der Satz des Pythagoras gilt für rechtwinklige Dreiecke.
+
+Eine Variable kann in einem Programm einen Wert speichern.
+Eine Funktion kann wiederverwendbaren Programmcode enthalten.
+Eine Schleife kann Anweisungen mehrfach ausführen.
+Eine Bedingung kann den Ablauf eines Programms beeinflussen.
+Eine Liste kann mehrere Werte speichern.
+Ein Dictionary speichert Schlüssel und zugehörige Werte.
+Eine Klasse kann Daten und Funktionen zusammenfassen.
+Ein Objekt kann eine Instanz einer Klasse sein.
+Ein Algorithmus beschreibt eine Folge von Verarbeitungsschritten.
+Quellcode ist der von Menschen geschriebene Programmcode.
+Ein Compiler kann Quellcode in eine andere Form übersetzen.
+Ein Interpreter kann Programmcode während der Ausführung verarbeiten.
+Eine Programmbibliothek stellt wiederverwendbare Funktionen oder Komponenten bereit.
+Ein Betriebssystem verwaltet Hardware und Software eines Computers.
+Ein Prozess ist ein ausgeführtes Programm.
+Ein Thread ist ein Ausführungsablauf innerhalb eines Prozesses.
+Ein Dateisystem organisiert Dateien und Verzeichnisse.
+Eine Datei kann Informationen dauerhaft speichern.
+Ein Ordner kann Dateien und weitere Ordner enthalten.
+Eine IP-Adresse kann ein Gerät oder eine Netzwerkschnittstelle in einem Netzwerk identifizieren.
+Ein Router verbindet verschiedene Netzwerke miteinander.
+Ein Switch verbindet Geräte innerhalb eines lokalen Netzwerks.
+DNS übersetzt Domainnamen in IP-Adressen.
+HTTP ist ein Protokoll für die Übertragung von Webinhalten.
+HTTPS verwendet zusätzlich eine verschlüsselte Verbindung.
+HTML beschreibt die Struktur einer Webseite.
+CSS beschreibt unter anderem das Aussehen einer Webseite.
+JavaScript kann Webseiten interaktiv machen.
+JSON ist ein häufig verwendetes Format zum Speichern strukturierter Daten.
+Python unterstützt verschiedene Programmierparadigmen.
+C++ ist eine kompilierte Programmiersprache.
+Java ist eine weit verbreitete Programmiersprache.
+Rust ist eine Programmiersprache mit starkem Fokus auf Speichersicherheit.
+SQL wird häufig zur Arbeit mit relationalen Datenbanken verwendet.
+Git ist ein Versionskontrollsystem.
+Ein Repository kann den Entwicklungsstand eines Projekts speichern.
+Ein Commit beschreibt eine gespeicherte Änderung in einem Git-Projekt.
+
+Künstliche neuronale Netzwerke bestehen aus miteinander verbundenen Verarbeitungseinheiten.
+Ein Trainingsdatensatz enthält Beispiele zum Lernen eines Modells.
+Ein Trainingsschritt aktualisiert die Parameter eines Modells.
+Ein Parameter ist ein lernbarer Wert innerhalb eines neuronalen Netzwerks.
+Ein Hyperparameter wird normalerweise außerhalb des Modells festgelegt.
+Die Lernrate beeinflusst die Größe von Parameteränderungen beim Training.
+Eine Loss-Funktion misst, wie stark die Vorhersagen eines Modells von den Zielwerten abweichen.
+Backpropagation berechnet Gradienten für das Training neuronaler Netzwerke.
+Ein Optimierer verwendet Gradienten, um Modellparameter anzupassen.
+Ein Embedding kann diskrete Daten in numerische Vektoren umwandeln.
+Ein Token ist eine Einheit, die ein Sprachmodell verarbeitet.
+Token können Wörter, Wortteile oder Zeichen sein.
+Ein Sprachmodell kann Wahrscheinlichkeiten für folgende Tokens berechnen.
+Ein Transformer verwendet Attention-Mechanismen zur Verarbeitung von Sequenzen.
+Attention ermöglicht es einem Modell, Beziehungen zwischen verschiedenen Positionen einer Sequenz zu berücksichtigen.
+Ein Datensatz kann in Trainingsdaten und Testdaten aufgeteilt werden.
+Überanpassung wird auch Overfitting genannt.
+Overfitting kann auftreten, wenn ein Modell Trainingsdaten zu stark auswendig lernt.
+Generalisierung beschreibt die Fähigkeit eines Modells, auf unbekannte Daten sinnvoll zu reagieren.
+Ein neuronales Netzwerk kann mehrere Schichten besitzen.
+Eine Aktivierungsfunktion verändert die Ausgabe eines Neurons.
+ReLU ist eine häufig verwendete Aktivierungsfunktion.
+GELU wird unter anderem in Transformer-Modellen verwendet.
+Ein Batch ist eine Gruppe von Trainingsbeispielen.
+Eine Epoche bezeichnet einen vollständigen Durchlauf durch einen Trainingsdatensatz.
+Ein Checkpoint kann den Trainingszustand eines Modells speichern.
+
+Bäume produzieren durch Photosynthese organische Stoffe.
+Kakteen sind an trockene Lebensräume angepasst.
+Seerosen können auf der Wasseroberfläche wachsen.
+Korallenriffe bestehen aus vielen Organismen und bilden komplexe Ökosysteme.
+Delfine sind Säugetiere.
+Wale sind ebenfalls Säugetiere.
+Fledermäuse sind die einzigen Säugetiere mit aktivem Flug.
+Pinguine sind Vögel, obwohl sie nicht fliegen können.
+Strauße gehören zu den größten heute lebenden Vögeln.
+Haie gehören zu den Fischen.
+Oktopusse besitzen acht Arme.
+Spinnen besitzen acht Beine.
+Insekten besitzen sechs Beine.
+Schmetterlinge gehören zu den Insekten.
+Ameisen leben häufig in sozialen Gemeinschaften.
+Bienen bilden Staaten mit verschiedenen Aufgaben.
+Frösche gehören zu den Amphibien.
+Schlangen gehören zu den Reptilien.
+Schildkröten gehören ebenfalls zu den Reptilien.
+Krokodile sind Reptilien.
+Eisbären leben in Regionen der Arktis.
+Kamele sind gut an trockene Regionen angepasst.
+
+Die meisten Erdbeben entstehen durch Bewegungen tektonischer Platten.
+Vulkane können Lava ausstoßen.
+Magma befindet sich unter der Erdoberfläche.
+Lava ist Magma, das die Erdoberfläche erreicht hat.
+Gebirge können durch die Bewegung tektonischer Platten entstehen.
+Ozeane bedecken einen großen Teil der Erdoberfläche.
+Der Pazifische Ozean ist der größte Ozean der Erde.
+Die Antarktis ist von einer großen Eismasse bedeckt.
+Die Sahara ist eine große Wüste in Afrika.
+Der Amazonas ist ein großer Fluss in Südamerika.
+Der Nil gehört zu den längsten Flüssen der Erde.
+Die Alpen liegen in Europa.
+Gletscher bestehen aus dauerhaft angesammeltem Eis.
+Gletscher können sich langsam bewegen.
+Erosion kann Gestein und Boden abtragen.
+Sedimente können sich über lange Zeiträume ablagern.
+Fossilien können Überreste oder Spuren früherer Lebewesen sein.
+Die Erde besitzt mehrere geologische Schichten.
+Die Erdkruste ist die äußerste feste Schicht der Erde.
+Der Erdmantel liegt unter der Erdkruste.
+Der Erdkern befindet sich im Inneren der Erde.
+
+Ein Buch besteht häufig aus gebundenen oder gehefteten Seiten.
+Eine Bibliothek kann Bücher und andere Medien bereitstellen.
+Eine Landkarte stellt geografische Informationen dar.
+Ein Kompass zeigt mithilfe des Erdmagnetfelds ungefähr die Himmelsrichtungen an.
+Norden, Süden, Osten und Westen sind die vier Haupthimmelsrichtungen.
+Eine Zeitzone beschreibt einen Bereich mit einer bestimmten gesetzlichen Zeit.
+Der Nullmeridian verläuft durch Greenwich.
+Der Äquator teilt die Erde in eine Nord- und eine Südhalbkugel.
+Breitengrade verlaufen parallel zum Äquator.
+Längengrade verlaufen zwischen Nord- und Südpol.
+Ein Globus ist ein verkleinertes Modell der Erde.
+Ein Kalender ordnet Tage, Wochen und Monate.
+Ein Jahrhundert umfasst 100 Jahre.
+Ein Jahrtausend umfasst 1000 Jahre.
+Ein Jahrzehnt umfasst 10 Jahre.
+Eine Woche hat sieben Tage.
+Ein normales Jahr hat zwölf Monate.
+
+Metall kann Wärme gut leiten.
+Holz ist im Allgemeinen ein schlechter Wärmeleiter.
+Glas ist transparent für einen Teil des sichtbaren Lichts.
+Keramik kann bei hohen Temperaturen stabil bleiben.
+Kunststoffe bestehen aus langen Molekülketten, die Polymere genannt werden können.
+Papier wird hauptsächlich aus pflanzlichen Fasern hergestellt.
+Glas wird hauptsächlich aus mineralischen Rohstoffen hergestellt.
+Beton besteht unter anderem aus Zement, Wasser und Gesteinskörnungen.
+Stahl ist eine Legierung, deren Hauptbestandteil Eisen ist.
+Aluminium besitzt eine vergleichsweise geringe Dichte.
+Kupfer wird häufig für elektrische Leitungen verwendet.
+Gold ist ein chemisches Element.
+Silber ist ein chemisches Element.
+Diamant und Graphit bestehen beide aus Kohlenstoff.
+Diamant besitzt eine sehr harte Kristallstruktur.
+Graphit kann elektrischen Strom leiten.
+
+Ein Computer verarbeitet Daten mithilfe elektronischer Schaltungen.
+Ein Prozessor führt Maschinenbefehle aus.
+RAM speichert Daten während der Nutzung eines Computers kurzfristig.
+SSD-Speicher verwendet Flash-Speicher.
+Eine Festplatte speichert Daten magnetisch.
+Eine GPU ist besonders für parallele Berechnungen geeignet.
+Ein Mainboard verbindet verschiedene Komponenten eines Computers.
+USB ist eine weit verbreitete Schnittstelle für Geräte und Datenübertragung.
+Bluetooth ermöglicht drahtlose Kommunikation über kurze Entfernungen.
+WLAN ermöglicht drahtlose Netzwerkverbindungen.
+Ein Monitor zeigt visuelle Informationen an.
+Eine Tastatur dient zur Eingabe von Zeichen und Befehlen.
+Eine Maus ermöglicht die Steuerung eines Zeigers.
+Ein Mikrofon wandelt Schall in elektrische Signale um.
+Ein Lautsprecher wandelt elektrische Signale in Schall um.
+Eine Webcam kann Bilder oder Videos aufnehmen.
+Ein Drucker kann digitale Inhalte auf Papier ausgeben.
+Ein Betriebssystem stellt grundlegende Funktionen für Programme bereit.
+Windows, Linux und macOS sind Betriebssysteme für Computer.
+Android ist ein weit verbreitetes mobiles Betriebssystem.
+Ein Browser lädt und stellt Webseiten dar.
+Ein Server stellt häufig Dienste oder Daten für andere Computer bereit.
+Ein Client nutzt einen Dienst eines Servers.
