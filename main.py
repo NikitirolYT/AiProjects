@@ -21,7 +21,7 @@ from orion_model import OrionTransformer
 from knowledge import find_answer
 
 
-BRAIN_FILE = "orion_brain_v0.5_lite.pth"
+BRAIN_FILE = "orion_brain_v0.8.pth"
 
 
 brain = torch.load(
