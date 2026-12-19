@@ -10,50 +10,7 @@ STOPWORDS = {
 
 
 KNOWLEDGE = [
-    {
-        "keywords": ["wolken", "wurzeln"],
-        "answer": "Nein. Wolken haben keine Wurzeln. Sie bestehen hauptsächlich aus winzigen Wassertröpfchen oder Eiskristallen in der Atmosphäre."
-    },
-    {
-        "keywords": ["erde", "planet"],
-        "answer": "Die Erde ist ein Planet und umkreist die Sonne."
-    },
-    {
-        "keywords": ["erde", "stern"],
-        "answer": "Nein. Die Erde ist kein Stern, sondern ein Planet."
-    },
-    {
-        "keywords": ["python"],
-        "answer": "Python ist eine Programmiersprache, die unter anderem für Softwareentwicklung, Datenverarbeitung und künstliche Intelligenz verwendet wird."
-    },
-    {
-        "keywords": ["milchstraße"],
-        "answer": "Die Milchstraße ist die Galaxie, in der sich unser Sonnensystem befindet."
-    },
-    {
-        "keywords": ["neuronales", "netzwerk"],
-        "answer": "Ein neuronales Netzwerk ist ein maschinelles Lernmodell, das aus miteinander verbundenen künstlichen Neuronen besteht."
-    },
-    {
-        "keywords": ["künstliche", "intelligenz"],
-        "answer": "Künstliche Intelligenz bezeichnet Computersysteme, die Aufgaben ausführen können, für die normalerweise menschliche Fähigkeiten benötigt werden."
-    },
-    {
-        "keywords": ["wasser", "mensch"],
-        "answer": "Wasser ist für Menschen lebenswichtig und wird unter anderem für viele biologische Prozesse benötigt."
-    },
-    {
-        "keywords": ["orion", "wer"],
-        "answer": "Ich bin Orion."
-    },
-    {
-        "keywords": ["orion", "name"],
-        "answer": "Mein Name ist Orion."
-    },
-    {
-        "keywords": ["orion", "kannst"],
-        "answer": "Ich kann Texte verarbeiten, Informationen aus meinem Wissenssystem verwenden und mit dir chatten."
-    }
+    
 ]
 
 
